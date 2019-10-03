@@ -7,5 +7,6 @@
 - indiana jones styled time limited, object avoidence map?
 - trash collection, several pick ups, start far or close?
 - taxi round trips (AI?)
-
+- route to work with three different routes
 #papers to compare to:
+
