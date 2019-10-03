@@ -1,4 +1,4 @@
-# Algorithm ideas:
+# Algorithm ideas: <br>
 -3D Map?
 -Blocked area 2D map?
 -robotic movement with goals/tasks?
