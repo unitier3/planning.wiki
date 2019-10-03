@@ -9,5 +9,6 @@
 - taxi round trips (AI?)
 - route to work with three different routes (depending on the goals - fuel, speed)
 - solving a maze
-#papers to compare to:
+
+## papers to compare to:
 
